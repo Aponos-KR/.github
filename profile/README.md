@@ -5,10 +5,6 @@
 </picture>
 </p>
 
-<p align="center">
-<b>기술로 사람들에게 더 편한 세상을 만들어주자.</b><br>
-<sub>Technology that makes everyday life easier for people.</sub>
-</p>
 
 <br>
 
